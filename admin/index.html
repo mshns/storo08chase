@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -16,21 +16,21 @@
   <body>
     <div class="controll">
       <form class="form">
-        <input class="year" type="number" required />
-        <input class="month" type="number" min="1" max="12" required />
+        <select class="month" required>
+          <option value="current" selected>Текущий месяц</option>
+          <option value="previous">Предыдущий месяц</option>
+        </select>
         <button type="submit">Отправить запрос</button>
       </form>
 
-      <button class="report" disabled>Скачать отчёт</button>
-      <button class="whole" disabled>Показать всех</button>
+      <button class="full" disabled>Показать всех</button>
     </div>
 
-    <h4 class="message">Введите год, месяц и отправьте запрос.</h4>
+    <h4 class="message">Выберите месяц и отправьте запрос</h4>
 
     <table>
       <thead>
         <tr>
-          <th>Идентификатор</th>
           <th>Логин игрока</th>
           <th>Рейк за месяц</th>
           <th>Chase выплата</th>
@@ -39,6 +39,6 @@
       <tbody class="table-body"></tbody>
     </table>
 
-    <script type="module" src="./index20240801.js"></script>
+    <script type="module" src="./index.js"></script>
   </body>
 </html>

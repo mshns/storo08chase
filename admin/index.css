@@ -16,6 +16,8 @@ body {
 
 .controll {
   display: flex;
+  width: 720px;
+  justify-content: space-between;
   margin: 20px;
 }
 
@@ -29,22 +31,29 @@ body {
 }
 
 button,
-input {
+input,
+.month {
   font-family: 'Roboto', sans-serif;
   font-size: 20px;
-  font-weight: bolder;
+  font-weight: bold;
+
+  outline: none;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  border: none;
 }
 
-button {
+button,
+.month {
   cursor: pointer;
 }
 
-.year {
-  width: 80px;
+.month {
+  width: 220px;
 }
 
-.month {
-  width: 56px;
+button:hover {
+  background-color: rgb(204, 204, 204, 0.5);
 }
 
 tr:nth-child(even) {
